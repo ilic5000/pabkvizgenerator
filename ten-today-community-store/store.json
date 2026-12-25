@@ -1,0 +1,86 @@
+{
+  "type": "tentoday-store",
+  "version": 1,
+  "name": "TV quizzes",
+  "name_sr": "TV kvizovi",
+  "description": "Questions collected from the TV quizzes Slagalica, Potera and Potjera. A fan project, not connected with the shows or their broadcasters.",
+  "description_sr": "Pitanja prikupljena iz TV kvizova Slagalica, Potera i Potjera. Projekat ljubitelja kvizova, nije povezan sa emisijama ni sa televizijama koje ih emituju.",
+  "author": "ilic5000",
+  "github": "https://github.com/ilic5000",
+  "image": "store.png",
+  "packs": [
+    {
+      "id": "slagalica_1080p_11k",
+      "name": "Slagalica 2019-2023",
+      "description": "Pitanja iz kviza Slagalica (RTS), iz epizoda od novembra 2019. do januara 2023.",
+      "language": "Serbian",
+      "questions": 11220,
+      "version": "1.0",
+      "section": "Slagalica",
+      "csv": "packs/slagalica-1080p.csv"
+    },
+    {
+      "id": "slagalica_720p_3.5k",
+      "name": "Slagalica 2018-2019",
+      "description": "Pitanja iz kviza Slagalica (RTS), iz epizoda od novembra 2018. do novembra 2019.",
+      "language": "Serbian",
+      "questions": 3286,
+      "version": "1.0",
+      "section": "Slagalica",
+      "csv": "packs/slagalica-720p-2.csv"
+    },
+    {
+      "id": "slagalica_720p_480_1.5k",
+      "name": "Slagalica 2018",
+      "description": "Pitanja iz kviza Slagalica (RTS), iz epizoda od maja do novembra 2018.",
+      "language": "Serbian",
+      "questions": 1461,
+      "version": "1.0",
+      "section": "Slagalica",
+      "csv": "packs/slagalica-720p-1.csv"
+    },
+    {
+      "id": "slagalica_320p_480p_720p_10k",
+      "name": "Slagalica 2010-2018",
+      "description": "Pitanja iz kviza Slagalica (RTS), iz starijih epizoda, od juna 2010. do aprila 2018.",
+      "language": "Serbian",
+      "questions": 8384,
+      "version": "1.0",
+      "section": "Slagalica",
+      "csv": "packs/slagalica-480p.csv"
+    },
+    {
+      "id": "potera_420",
+      "name": "Potera",
+      "description": "Pitanja iz kviza Potera.",
+      "language": "Serbian",
+      "questions": 399,
+      "version": "1.0",
+      "section": "Potera & Potjera",
+      "section_sr": "Potera i Potjera",
+      "csv": "packs/potera.csv"
+    },
+    {
+      "id": "potjera_7900",
+      "name": "Potjera",
+      "description": "Pitanja iz kviza Potjera (HRT).",
+      "language": "Croatian",
+      "questions": 7866,
+      "version": "1.0",
+      "section": "Potera & Potjera",
+      "section_sr": "Potera i Potjera",
+      "csv": "packs/potjera-7900.csv"
+    },
+    {
+      "id": "potjera_2700",
+      "name": "Potjera 2016-2022",
+      "description": "Pitanja iz kviza Potjera (HRT), iz epizoda od veljače 2016. do srpnja 2022.",
+      "language": "Croatian",
+      "questions": 2614,
+      "version": "1.0",
+      "section": "Potera & Potjera",
+      "section_sr": "Potera i Potjera",
+      "csv": "packs/potjera-2700.csv"
+    }
+  ]
+}
